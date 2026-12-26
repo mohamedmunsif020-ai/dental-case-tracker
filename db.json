@@ -1,0 +1,8 @@
+{
+  "cases": [
+    { "id": 1, "patient": "P-1042", "dentist": "Dr. Salma Adel", "type": "Crown", "due": "2026-12-24", "status": "In progress" },
+    { "id": 2, "patient": "P-1043", "dentist": "Dr. Karim Nabil", "type": "Implant guide", "due": "2026-12-30", "status": "New" },
+    { "id": 3, "patient": "P-1038", "dentist": "Dr. Salma Adel", "type": "Aligner", "due": "2026-12-20", "status": "Delivered" },
+    { "id": 4, "patient": "P-1047", "dentist": "Dr. Mona Fathy", "type": "Bridge", "due": "2027-01-04", "status": "In progress" }
+  ]
+}
